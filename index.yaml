@@ -3,13 +3,13 @@ entries:
   argocd-config:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2025-08-26T13:49:41.497170026+02:00"
+    created: "2025-08-26T14:00:00.582364034+02:00"
     description: A Helm chart for Kubernetes to deploy ArgoCD using OpenShift GitOps
-    digest: 471eb1db4eafcbd4d03d78a48c7c8c69e833f2b42138097c57b1de64dfa3b67c
+    digest: f9f4849a3d63ee396aee601789106619ebf7e4e33469a07841c15b0b9584f97e
     icon: https://raw.githubusercontent.com/argoproj/argo-cd/master/docs/assets/argo.png
     name: argocd-config
     type: application
     urls:
-    - https://alvarolop.github.io/ocp-gitops-playground/argocd-config-0.1.9.tgz
-    version: 0.1.9
-generated: "2025-08-26T13:49:41.496617717+02:00"
+    - https://alvarolop.github.io/ocp-gitops-playground/argocd-config-0.1.10.tgz
+    version: 0.1.10
+generated: "2025-08-26T14:00:00.582036518+02:00"

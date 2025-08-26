@@ -85,10 +85,8 @@ spec:
       g, system:cluster-admins, role:admin
       g, cluster-admins, role:admin
     scopes: '[groups]'
-  disableAdmin: {{ .Values.server.disableAdmin | default true }}
-  {{- if .Values.server.usersAnonymousEnabled }}
+  disableAdmin: {{ .Values.server.disableAdmin }}
   usersAnonymousEnabled: {{ .Values.server.usersAnonymousEnabled }}
-  {{- end }}
   repo:
     resources:
       limits:
