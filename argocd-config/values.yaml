@@ -13,3 +13,10 @@ runOnInfra:
 argoRollout:
   enabled: false
   ha: false
+
+# ArgoCD server configuration
+server:
+  # Disable admin user (default: true for security)
+  disableAdmin: true
+  # Enable anonymous users (default: false for security)
+  usersAnonymousEnabled: false
