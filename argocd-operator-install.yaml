@@ -6,6 +6,14 @@ metadata:
   labels:
     openshift.io/cluster-monitoring: 'true'
 ---
+# GitOps 1.23+ no longer creates it when DISABLE_DEFAULT_ARGOCD_INSTANCE=true
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: openshift-gitops
+  labels:
+    openshift.io/cluster-monitoring: 'true'
+---
 apiVersion: operators.coreos.com/v1
 kind: OperatorGroup
 metadata:
