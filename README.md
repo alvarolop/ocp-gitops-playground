@@ -34,7 +34,7 @@ Second, we are going to deploy our ArgoCD instance manually using the following 
 
 ```bash
 helm repo add alvarolop-gitops https://alvarolop.github.io/ocp-gitops-playground/
-helm upgrade --install argocd alvarolop-gitops/argocd-config --namespace openshift-gitops \
+helm upgrade --install argocd alvarolop-gitops/argocd-config --namespace openshift-gitops --create-namespace \
   --set global.namespace=openshift-gitops \
   --set global.clusterName=argocd \
   --set global.clusterDomain=$(oc get dns.config/cluster -o jsonpath='{.spec.baseDomain}') \
